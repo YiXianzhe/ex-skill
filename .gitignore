@@ -22,3 +22,6 @@ Thumbs.db
 # Temp files
 /tmp/
 *.tmp
+
+# Local Claude Code skill installs
+.claude/
